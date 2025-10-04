@@ -1,0 +1,148 @@
+/* --- Reset Básico y Estilos Globales --- */
+:root {
+  --background-color: #0f0c29;
+  --card-bg: #1a1a2e;
+  --accent-color: #00f5d4;
+  --primary-text: #f1f1f1;
+  --secondary-text: #a9a9b8;
+  --border-radius: 16px;
+  --box-shadow: 0 8px 24px rgba(0, 245, 212, 0.15);
+  --secondary-text: #a6adc8;
+}
+
+body {
+  font-family: 'Sora', sans-serif;
+  background-color: var(--background-color);
+  color: var(--primary-text);
+}
+
+/* --- Contenedor Principal de la App --- */
+main {
+  background-color: var(--container-bg);
+  padding: 24px;
+  border-radius: 8px;
+  box-shadow: var(--box-shadow);
+  width: 100%;
+  max-width: 500px;
+  box-sizing: border-box;
+}
+
+h1 {
+  text-align: center;
+  font-size: 28px;
+  margin-bottom: 24px;
+  color: var(--accent-color);
+}
+
+/* --- Formulario --- */
+form {
+  display: flex;
+  gap: 10px;
+  margin-bottom: 24px;
+}
+
+input[type="text"] {
+  flex-grow: 1;
+  padding: 12px;
+  font-size: 16px;
+  border: 1px solid var(--border-color);
+  border-radius: 6px;
+  transition: border-color 0.2s, box-shadow 0.2s;
+}
+
+input[type="text"]:focus {
+  outline: none;
+  border-color: var(--accent-color);
+  box-shadow: 0 0 0 2px rgba(24, 119, 242, 0.2);
+}
+
+/* --- Botones --- */
+button {
+  padding: 12px 18px;
+  font-size: 16px;
+  font-weight: bold;
+  border: none;
+  border-radius: 6px;
+  cursor: pointer;
+  transition: background-color 0.2s, transform 0.1s;
+}
+
+button:active {
+  transform: scale(0.98);
+}
+
+form button {
+  background-color: var(--accent-color);
+  color: white;
+}
+
+form button:hover {
+  background-color: var(--accent-hover);
+}
+
+/* --- Lista de Tareas --- */
+h2 {
+    border-bottom: 1px solid var(--border-color);
+    padding-bottom: 8px;
+    margin-top: 0;
+    font-size: 20px;
+}
+
+ul {
+  list-style-type: none;
+  padding: 0;
+  margin: 0;
+}
+
+/* --- Item de la Tarea (li) --- */
+li {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 12px 0;
+  border-bottom: 1px solid var(--border-color);
+  font-size: 17px;
+}
+
+li:last-child {
+  border-bottom: none;
+}
+
+.task-text.completed {
+    text-decoration: line-through;
+    color: var(--secondary-text);
+}
+
+li div {
+  display: flex;
+  gap: 8px;
+}
+
+li button {
+  font-size: 12px;
+  padding: 6px 10px;
+  background-color: #f0f2f5;
+  color: var(--primary-text);
+}
+
+li button:hover {
+    background-color: #e4e6eb;
+}
+
+li .complete-btn {
+    border: 1px solid var(--success-color);
+    color: var(--success-color);
+}
+li .complete-btn:hover {
+    background-color: var(--success-color);
+    color: white;
+}
+
+li .delete-btn {
+    border: 1px solid var(--danger-color);
+    color: var(--danger-color);
+}
+li .delete-btn:hover {
+    background-color: var(--danger-color);
+    color: white;
+}
